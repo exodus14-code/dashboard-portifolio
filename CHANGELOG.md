@@ -5,6 +5,21 @@ Formato: [vX.Y.Z] - YYYY-MM-DD
 
 ---
 
+## [v1.4.0] - 2026-05-21
+
+### Adicionado
+- Gráfico de evolução do patrimônio (linha temporal com mín/máx/atual)
+- Sistema de snapshot diário automático do valor total do portfólio
+- Comparação com benchmarks (CDI, IBOV, S&P500, BTC)
+- Integração com APIs: BCB SGS (CDI), CoinGecko (BTC), Stooq (IBOV/S&P500)
+- Cache diário de benchmarks no localStorage
+- Auto-fetch de benchmarks ao carregar a página
+
+### Versões intermediárias
+- v1.2.0 e v1.3.0: incrementos de funcionalidade
+
+---
+
 ## [v1.1.0] - 2026-05-10
 
 ### Adicionado

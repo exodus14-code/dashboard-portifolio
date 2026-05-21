@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "PowerShell(gh auth status 2>&1)",
+      "Bash(git add *)",
+      "Bash(git commit -m 'feat: adiciona evolucao do patrimonio e comparacao com benchmarks *)"
+    ]
+  }
+}
