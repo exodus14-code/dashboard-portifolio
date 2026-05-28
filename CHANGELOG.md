@@ -5,6 +5,26 @@ Formato: [vX.Y.Z] - YYYY-MM-DD
 
 ---
 
+## [v1.5.0] - 2026-05-27
+
+### Melhorias visuais (UX/UI Enterprise Premium)
+- Fonte Inter importada (padrao Stripe, Linear, Vercel, GitHub)
+- Logo SVG com icone de chart + gradiente azul/ciano
+- Badge "AO VIVO" pulsando no header
+- Subtitulo "Portfolio Dashboard" na marca
+- Icones SVG nos botoes de acao (relogio, lua, sino)
+- Navegacao underline estilo Linear/Stripe (substituiu tabs coloridas)
+- KPI cards com linha gradiente no topo e glow no hover
+- H2 com barra azul + linha separadora fade lateral
+- Tabela com header sticky, primeira coluna em destaque
+- FX cards com icone circular e variacao em pilula colorida
+- Dialog com sombra ambiente azul e backdrop blur aumentado
+- Background com gradiente radial refinado + suporte a font-features
+- Scrollbar customizada + selecao de texto com cor primaria
+- Versao atualizada para v1.5.0
+
+---
+
 ## [v1.4.0] - 2026-05-21
 
 ### Adicionado
