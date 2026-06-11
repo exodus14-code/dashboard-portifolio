@@ -5,6 +5,26 @@ Formato: [vX.Y.Z] - YYYY-MM-DD
 
 ---
 
+## [v1.6.0-junho] - 2026-06-11
+
+### Adicionado
+- Botao Editar em cada linha da tabela de posicoes (edita sem precisar excluir e recriar)
+- Toggle BRL/USD no cabecalho do Portfolio para ver valores em Real ou Dolar
+- Conversao automatica usando cotacao ao vivo ao alternar moeda
+- Aba "DeFi Yields" com top 5 stable pools do DeFiLlama (APY atual, media 30d, TVL)
+
+### Removido
+- BTC e HYPE removidos dos graficos, alertas e estrategias padrao
+- Migracoes automaticas limpam entradas antigas de BTC/HYPE no localStorage
+- Aba Briefing simplificada: sem noticias macro/Brasil, apenas oportunidades DeFi
+
+### Melhorias
+- Formulario de posicao reutilizado para edicao (preserva data de entrada e ID original)
+- Filtro de qualidade nas pools DeFi: TVL > $1M, sem risco de impermanent loss
+- Toast de confirmacao ao alternar moeda de exibicao
+
+---
+
 ## [v1.5.0] - 2026-05-27
 
 ### Melhorias visuais (UX/UI Enterprise Premium)
