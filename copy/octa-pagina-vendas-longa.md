@@ -1,28 +1,19 @@
-# OCTA — Página de Vendas (Versão LONGA — Público Frio)
+# OCTA — Página de Vendas (Versão LONGA — Público Frio) — REVISÃO 2
 
 > Framework: Gary Halbert / Resposta Direta
 > Extensão: ~2.100 palavras | Objetivo: empresário que nunca considerou vender para o governo
-> Fonte das informações: site OCTA + briefing do fundador. Nenhuma estrutura reaproveitada.
+> Ajustes aplicados: sem preços na página (valor só no diagnóstico), garantia mesclada,
+> headline definida, depoimentos reais inseridos.
 
 ---
 
-## Variações de Headline Principal
+## Headline Principal (ESCOLHIDA)
 
-1. **O Maior Comprador do Brasil Está Comprando Todos os Dias — de Empresas Menores Que a Sua. Por Que Não Da Sua?**
+**Como Empresários Comuns Estão Abrindo Um Segundo Canal de Vendas em Contratos com o Estado e Municípios? — Sem Parar de Vender Para o Mercado Privado e Sem Entender Nada de Licitação!**
 
-2. **Enquanto Você Briga por Cliente Que Pechincha e Atrasa, Existe Um Comprador Com Orçamento Aprovado Procurando Exatamente o Que Você Vende**
+## Sub-headline
 
-3. **Como Empresários Comuns Estão Abrindo Um Segundo Canal de Vendas Com Contratos Públicos — Sem Parar de Vender Para o Mercado Privado e Sem Entender Nada de Licitação**
-
----
-
-## Variações de Sub-headline
-
-1. **Você não precisa de tempo, de equipe nem de experiência com edital. Precisa apenas de uma empresa com CNPJ ativo — a OCTA faz o resto.**
-
-2. **Mais de R$ 8,45 milhões em contratos públicos já foram conquistados para empresas atendidas pela OCTA. Empresas de limpeza, papelaria, construção... e talvez a próxima seja a sua.**
-
-3. **Descubra por que ex-empresários que conheceram esse mercado por dentro dizem a mesma coisa: vender para o governo é o canal de vendas mais ignorado do Brasil.**
+**Você não precisa de tempo, de equipe nem de experiência com edital. Precisa apenas de uma empresa com CNPJ ativo — a OCTA faz o resto.**
 
 ---
 
@@ -120,9 +111,16 @@ Empresas como a sua.
 
 ---
 
-## [TESTIMONIAL SECTION PLACEHOLDER]
+## Depoimentos
 
-*(Inserir aqui os depoimentos reais de clientes, com nome, segmento e valor em contratos.)*
+> "Não acreditava que minha empresa de limpeza poderia ganhar contratos com prefeituras. Hoje temos 4 contratos ativos com municípios da região."
+> — **Éder S.**, Limpeza e Conservação — ✦ R$ 480 mil em contratos
+
+> "Tentei dois anos sozinha e nunca passei da habilitação. Com a OCTA, ganhei meu primeiro pregão em menos de 60 dias."
+> — **Maria A.**, Materiais de Escritório — ✦ R$ 720 mil em contratos
+
+> "A parceria transformou nossa empresa. Hoje participamos de dezenas de licitações por mês com segurança total."
+> — **Carlos R.**, Construtora e Reformas — ✦ R$ 2,2 mi em contratos
 
 ---
 
@@ -155,17 +153,15 @@ Veja o que você recebe — e o que isso significa na prática:
 **Acompanhamento até a assinatura do contrato**
 → Ganhou? A OCTA segue junto até o contrato estar assinado e você saber exatamente o que entregar, quando e como.
 
-**Investimento: R$ 1.500 por mês + 3% sobre o valor das licitações ganhas.**
+**Investimento:** menos do que custaria montar um setor próprio — e o valor exato depende do perfil e do nicho da sua empresa. Por isso ele é apresentado no **diagnóstico gratuito**, junto com o plano certo para o seu caso.
 
-Pare e compare: um único funcionário júnior para cuidar de licitações custaria mais que isso — em salário, encargos, sistema e treinamento. E seria **uma** pessoa aprendendo. Aqui você leva uma equipe inteira que já conquistou milhões em contratos.
-
-E repare no detalhe dos 3%: **a OCTA só ganha a parte maior quando você ganha.** O interesse é o mesmo que o seu — vencer licitações.
+O que podemos adiantar: parte da remuneração da OCTA é um **percentual sobre as licitações que você ganha.** Ou seja: **nosso maior ganho só existe quando você vence.**
 
 ---
 
 #### **Caminho 2 — Consultoria Pontual: para quem já tem um alvo específico**
 
-Viu uma licitação que parece perfeita para sua empresa? Não precisa assinar nada mensal.
+Viu uma licitação que parece perfeita para sua empresa? Não precisa de nada mensal.
 
 **Participação em um pregão específico**
 → A OCTA entra naquela disputa por você, do edital à sessão de lances.
@@ -176,17 +172,21 @@ Viu uma licitação que parece perfeita para sua empresa? Não precisa assinar n
 **Revisão e validação de proposta**
 → Sua proposta passa pelo pente-fino de quem sabe o que elimina concorrentes.
 
-**Investimento: R$ 300 + 3% sobre o valor do contrato ganho.**
-
-R$ 300. Menos do que muitos empresários gastam num jantar de negócios — para disputar um contrato que pode valer dezenas ou centenas de milhares de reais.
+**Investimento:** pontual, sem mensalidade — apresentado no **diagnóstico gratuito.**
 
 ---
 
-#### **Bônus** *(sugestões a validar — ver notas no final)*
+## Garantia
 
-- **[BÔNUS 1 — sugestão]** Cadastro completo da empresa nos portais de compras públicas, sem custo adicional.
-- **[BÔNUS 2 — sugestão]** Diagnóstico do potencial do seu nicho: quanto o governo comprou do seu tipo de produto/serviço na sua região.
-- **[BÔNUS 3 — sugestão]** Checklist "Empresa Pronta para Licitar" — os documentos que sua empresa precisa ter em dia.
+### **Você Nunca Fica Preso. E Nós Só Ganhamos de Verdade Quando Você Vence.**
+
+**Cancele quando quiser. Sem multa. Sem fidelidade. Sem contrato de 12 meses.**
+
+Se em qualquer momento você sentir que não vale a pena, você encerra — simples assim.
+
+E tem mais: como parte da remuneração da OCTA é um percentual sobre os contratos que você ganha, **nosso maior ganho só existe quando você vence.** Se você não vence, nós perdemos junto.
+
+É por isso que ninguém aqui vai te empurrar para edital que não vale a pena disputar.
 
 ---
 
@@ -223,27 +223,10 @@ A única pergunta é: **quanto tempo mais você vai deixar esse dinheiro na mesa
 ---
 ---
 
-## NOTAS PARA O FUNDADOR (não publicar)
+## NOTAS (não publicar)
 
-### Ideias de GARANTIA para o ramo de licitações
-
-Importante: **nunca prometa vitória em licitação** — além de impossível de garantir, mina a credibilidade e pode gerar problema jurídico. As garantias abaixo funcionam porque removem risco sem prometer resultado:
-
-1. **Sem fidelidade (a mais forte para assessoria):** "Cancele quando quiser. Sem multa, sem contrato de 12 meses." Ataca o maior medo do empresário: ficar preso pagando R$ 1.500/mês.
-2. **Garantia de atividade:** "Se em 60 dias não apresentarmos nenhum edital compatível com seu nicho, o mês seguinte é grátis" (ou devolução do mês). Você garante o *trabalho*, não a vitória — e isso está 100% sob seu controle.
-3. **Garantia de entrega na consultoria:** análise de edital entregue em prazo definido (ex.: 48h úteis) ou devolução dos R$ 300.
-4. **Reforço do alinhamento:** os 3% já são meia garantia — "nosso maior ganho só existe quando você vence". Vale repetir isso na página.
-
-### Ideias de BÔNUS
-
-1. **Cadastro nos portais** (Compras.gov/SICAF, BLL, Licitanet etc.) incluso — custo baixo para você, percepção de valor alta.
-2. **Relatório do nicho:** levantamento do que órgãos da região compraram no segmento do cliente no último ano (dados públicos). Excelente para fechar no diagnóstico.
-3. **Checklist de habilitação** em PDF — vira também isca digital para a versão curta da página.
-4. **1ª análise de edital grátis** para quem fechar a assessoria no diagnóstico.
-
-### Observações sobre a copy
-
-- Palavras: ~2.100 (dentro da faixa longa 1.500–3.000).
-- Todos os números usados (R$ 8,45M, +3 anos, preferência legal a ME/EPP, sucesso ~zero sem assessoria) vieram do site/briefing. Se algum não for defensável com dados, avise que eu removo.
-- Depoimentos ficaram como placeholder conforme o framework — os três do site atual (Éder S., Maria A., Carlos R.) encaixam direto ali.
-- Preços foram anunciados abertamente na página. Se preferir deixar o preço só para o diagnóstico (como o site atual faz no FAQ), eu adapto o bloco de oferta.
+- Preços removidos da página por decisão do fundador — valor revelado apenas no diagnóstico.
+- Garantia adotada (mescla): "cancele quando quiser, sem multa/fidelidade" + "nosso maior ganho só existe quando você vence".
+- Bônus sugeridos (cadastro nos portais, relatório do nicho, checklist de habilitação, 1ª análise de edital grátis) ficaram FORA do HTML até serem validados. Quando decidir quais oferecer, é fácil adicionar.
+- Depoimento da Maria A.: corrigido "sozinho" → "sozinha" (concordância).
+- Arquivo pronto para hospedagem: `copy/octa-pagina-vendas-longa.html` (renomear para `index.html` ao subir).
