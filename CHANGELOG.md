@@ -5,6 +5,26 @@ Formato: [vX.Y.Z] - YYYY-MM-DD
 
 ---
 
+## [v1.7.0] - 2026-10-18
+
+### Adicionado
+- Novo app OCTA na pasta `octa/`: gestao de um negocio de impressao 3D (PWA em portugues, celular primeiro)
+- Etapa 1 - Precificacao: assistente de primeiro acesso, configuracoes, impressoras, materiais, produtos com ficha tecnica, custo por peca, preco por canal, simulador e calculadora rapida
+- Etapa 2 - Estoque: locais e movimentacoes, compra de material com custo medio, registrar producao, venda rapida, alertas e "O que imprimir"
+- Etapa 3 - Parceiros: expositores, mix, instalacao, reposicao, visita de acerto em 5 passos, comprovante, pendencias, agenda, desempenho e termo de consignacao
+- Etapa 4 - Pedidos e clientes: orcamento, Kanban de etapas, sinal e saldo, cancelamento, mensagens de WhatsApp e ficha do cliente
+- Etapa 5 - Inicio, relatorios e backup: painel do dia e do mes, relatorios por periodo (canal, produto, parceiro, materiais, dinheiro que entrou, receita do ano e limite do MEI), CSV para o Excel, backup e restauracao
+- Dados de exemplo com os Exemplos A a G da especificacao (conferidos ao centavo)
+- Sincronizacao opcional na nuvem (Supabase) e 298 testes automatizados
+
+### Documentacao
+- `octa/ESPECIFICACAO.md`, `octa/DECISOES.md` (72 decisoes), `octa/CONVENCOES.md` e `octa/NUVEM.md`
+
+### Manutencao
+- `.gitignore` para os arquivos `desktop.ini` do Google Drive, configuracao local e mapas do build
+
+---
+
 ## [v1.6.0-junho] - 2026-06-11
 
 ### Adicionado
