@@ -5,5 +5,5 @@ desktop.ini
 .claude/launch.json
 .claude/worktrees/
 
-# OCTA: mapas de depuracao do build (o app usa so dist/app.js e dist/app.css)
-octa/dist/*.map
+# App OCTA: tem repositorio proprio (https://github.com/exodus14-code/GESTAO-3D)
+octa/

@@ -5,6 +5,17 @@ Formato: [vX.Y.Z] - YYYY-MM-DD
 
 ---
 
+## [v1.7.1] - 2026-10-18
+
+### Removido
+- App OCTA (pasta `octa/`) retirado deste repositorio: agora fica so no repositorio proprio GESTAO 3D
+  (https://github.com/exodus14-code/GESTAO-3D, versao v1.0.0)
+
+### Manutencao
+- `.gitignore` ignora a pasta `octa/` (copia local de trabalho) no lugar dos mapas do build
+
+---
+
 ## [v1.7.0] - 2026-10-18
 
 ### Adicionado
