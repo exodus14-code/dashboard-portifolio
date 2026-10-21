@@ -5,6 +5,18 @@
 - Branch principal: `main`
 - Diretorio local: `G:\Meu Drive\Claude-Code\Dash Portifolio`
 
+## Salvamento automatico (obrigatorio)
+
+Ao final de **toda tarefa** que alterar arquivos, sem esperar o usuario pedir:
+
+1. `git add -A`
+2. `git commit -m "tipo(escopo): descricao curta"` (seguir as convencoes de commit abaixo)
+3. `git push -u origin <branch-atual>`
+
+- Em sessoes na nuvem (claude.ai/code), o push vai para a branch designada da sessao, nao para `main`.
+- O ambiente na nuvem e temporario: o que nao foi enviado com push se perde quando ele e desligado.
+- Este salvamento nao cria versao/tag nem altera o CHANGELOG; isso continua sendo feito so pelo comando de deploy abaixo.
+
 ## Comando de deploy no GitHub
 
 Quando o usuario disser **"salve"**, **"suba"**, ou **"atualize no github"** (ou variacoes), voce deve:
